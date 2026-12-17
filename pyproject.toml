@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "kennedy-radio"
+version = "0.1.0"
+description = "ASTRO 121 Radio Lab utilities (data I/O, spectra, plotting)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "matplotlib", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

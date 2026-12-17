@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Package build files
+*.egg-info/
+build/
+dist/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Editor backup files
+*.save
+*.swp
+
+# Testing cache
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+.env
