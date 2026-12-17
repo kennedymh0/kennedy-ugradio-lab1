@@ -57,4 +57,65 @@ All 13 numerical tests passed during local development.
 
 ## Experimental Data
 
-Experimental recordings and the lab report are maintained separately from this package. The report uses relative file paths to access the accompanying data directory.
+The accompanying `data/` directory contains 65 experimental
+NPZ files collected during Lab 1 by the Nyquil Stars group.
+
+The recordings are organized into four subdirectories:
+
+- `data/sinewave_test/`: Sinusoidal voltage recordings
+- `data/nyquist/`: Nyquist sampling and aliasing measurements
+- `data/noise_test/`: Noise voltage recordings
+- `data/mixer/`: Heterodyne mixer measurements
+
+The report uses relative file paths to access these recordings.
+The original data directory structure must be preserved.
+
+## Reproducing the Lab Report
+
+The completed report is provided in
+`Lab1_Kennedy_Haynes_Report.ipynb`.
+
+To reproduce the analysis, obtain the complete submission
+directory, navigate to it, and install the package and
+additional notebook dependencies:
+
+```bash
+python -m pip install -e .
+python -m pip install pandas jupyter ipykernel
+```
+
+Launch Jupyter Notebook from the same directory:
+
+```bash
+jupyter notebook
+```
+
+Open `Lab1_Kennedy_Haynes_Report.ipynb`, restart the
+kernel, and run all cells sequentially.
+
+All experimental data required by the notebook are included
+in the submission. Figures are generated inline and saved
+to a `figures/` directory created during execution.
+
+No SDR hardware is required to reproduce the report analysis.
+
+## Data Acquisition Scripts
+
+The `scripts/acquisition/` directory contains original
+collaborative data acquisition code developed by the
+Nyquil Stars group during Spring 2026.
+
+The scripts document the collection of sinusoidal signals,
+noise recordings, and heterodyne mixer measurements using
+the laboratory SDR hardware and the `ugradio` package.
+
+These scripts are preserved for documentation, including
+historical versions, and are not required to execute the
+report notebook. Some historical versions may require
+modifications to run with the final acquisition functions.
+
+Original group repository:
+https://github.com/kennedymh0/Astro-121-Radio-Stars
+
+The `kennedy_radio` analysis package and accompanying report
+were developed individually by Kennedy Haynes.
